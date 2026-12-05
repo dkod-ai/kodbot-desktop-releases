@@ -1,12 +1,12 @@
 {
-  "version": "0.419.14",
-  "commit": "7e3c4ded5422b66be0bbf02cbb0a497e86381a90",
+  "version": "0.419.15",
+  "commit": "b5afd5f5c5f5407b559795da57a1f67933451ca7",
   "dmg": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.419.14/KodBot-0.419.14-arm64.dmg",
-    "sha512": "82a1cc5dc2f18827f6a5d241f883bd5429a843bce76295b2add9e3ff7e50f37bc135250d0984e4dc50065349256bd81c2bfa7ffc8fe276942cecfd3a2f5f922a"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.419.15/KodBot-0.419.15-arm64.dmg",
+    "sha512": "66287fe4404fd17b203b5d1882b5d5a2c011a93c61dbdf0bce39467c4954d866e44c32138f0a2f5a6f93edfa9a49c22d993096eeecd40ebc943b202b6d81a62b"
   },
   "zip": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.419.14/KodBot-0.419.14-arm64.zip",
-    "sha512": "725444ae669f4038a7926d338bdb6fb7cda4016177dd37e2d2ec53a1a425f074d0e435fb7bc5aa506acef94b482d4f0eaec487fd1ef54364b16bddfaabc27d4e"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.419.15/KodBot-0.419.15-arm64.zip",
+    "sha512": "3dcdb5c3e5a4a99e229c089be2d5894c60f72debb9ab94e78762bace86f4eed16b125c09e2b88b7d924bb1c4bc10c8850b80bcbfa3dc43e7066740a6ff108f90"
   }
 }

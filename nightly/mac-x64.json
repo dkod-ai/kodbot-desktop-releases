@@ -1,12 +1,12 @@
 {
-  "version": "0.546.4-nightly.202612111023",
-  "commit": "966a01344d6fb6bb639edaca8e377913a7363dde",
+  "version": "0.549.3-nightly.202612111215",
+  "commit": "422cd983f0b35b535d77ed34ce3b56dcb27f0c6d",
   "dmg": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.546.4-nightly.202612111023/KodBot-0.546.4-nightly.202612111023-x64.dmg",
-    "sha512": "e46f17cfbea513cfc76a10876008d9ff501bd86fdb03127e3834bb06039410088395447816e80ef92ba73691f6d777de54e6bd1af39d96945f5bc9a896c87569"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.549.3-nightly.202612111215/KodBot-0.549.3-nightly.202612111215-x64.dmg",
+    "sha512": "e7d4dfce7039f85359dbbf6cbf6a226b4a66ef3548dcf21ae2d32f3c6bee1ba1390964517338246390ba61d4e77fc638dd964c1fb698b8139bbb463cddfb10e5"
   },
   "zip": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.546.4-nightly.202612111023/KodBot-0.546.4-nightly.202612111023-x64.zip",
-    "sha512": "9222dae7c93fb7ec9e9b19291b93a9b281881ccf7afb3182678f8f98f44e97da6639de30f703c2d1c035f02b2b2d3cdc281d35e1d4b54c6b0ff949c8357b5643"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.549.3-nightly.202612111215/KodBot-0.549.3-nightly.202612111215-x64.zip",
+    "sha512": "091723b91f5b0810be8312802bd45c64afc0bcff8546305f29259c971b63405f3fa753e9d44c4368eaa66eaab1605ab43bdd2d0b102957ef5763c08e64738d6e"
   }
 }

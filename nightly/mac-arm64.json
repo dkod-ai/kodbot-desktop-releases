@@ -1,17 +1,17 @@
 {
-  "version": "0.651.5-nightly.202612201746",
-  "commit": "03fcc9c0dac09552ebf02ab788c58b69b7175334",
+  "version": "0.653.1-nightly.202612201811",
+  "commit": "8b3fdcfae929fd2ce2e0ab79cd3a994465dd3492",
   "dmg": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.651.5-nightly.202612201746/KodBot-0.651.5-nightly.202612201746-arm64.dmg",
-    "sha512": "7844fedf8d77cdd6895a4ea11499d57c78068ffb13b054651a5657dae60ff6e150cbed885f0b1eb31b283295ddf819a6044dd500485690cf1ecf268c5d20088c"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.653.1-nightly.202612201811/KodBot-0.653.1-nightly.202612201811-arm64.dmg",
+    "sha512": "4f52145f250083e7cbedcfa90cb65370a589d28f0136e867fe747c8fb33e9cba06f8d5eec0233047d9c2022e628ac53935684e4c90b504af408b4ac37a4409f1"
   },
   "zip": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.651.5-nightly.202612201746/KodBot-0.651.5-nightly.202612201746-arm64.zip",
-    "sha512": "47971316a88cc726f9ba5b189ddeec11c39e9818a3b803650c43c7f04a45a55142da66c12f7d6140137d5c3a7cc898c511ed474d5d769dc5e72090a8c834ecf7"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.653.1-nightly.202612201811/KodBot-0.653.1-nightly.202612201811-arm64.zip",
+    "sha512": "abb8f2d403e90433905c5e16603426c3dc0f34f3a82af358af476e54b5fc19306810e6d70eb94b433c860eebfeb62d31dace8f688fa04b006424ccce49e564b5"
   },
   "delta": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.651.5-nightly.202612201746/KodBot-0.651.5-nightly.202612201746-arm64-from-0.647.1-nightly.202612201131.delta",
-    "sha512": "b8bb33389b0bc0ef722c8b1ac2e254ea8e56d5b792f3111083cbf48ee3236bf733acddce259d4a51f490b139c8ab60fb91c460ec2d5b1d95b2434f371b5ca0fc",
-    "from": "0.647.1-nightly.202612201131"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.653.1-nightly.202612201811/KodBot-0.653.1-nightly.202612201811-arm64-from-0.651.5-nightly.202612201746.delta",
+    "sha512": "146aeddad63522ad8a350f0644d5e0d5af00af9103965848472328159e872eb7ffda5219535ad51c90e94a6109ee9c516d92779c55662cf09b3d49a08b0df73a",
+    "from": "0.651.5-nightly.202612201746"
   }
 }

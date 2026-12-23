@@ -1,0 +1,8 @@
+{
+  "version": "0.719.0",
+  "commit": "326bafdb18ebe1491a0c66314e18d7b9a49069ed",
+  "exe": {
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.719.0/KodBot-0.719.0-x64-setup.exe",
+    "sha512": "3a732bb483dbd9ad22195186bbd75bef9bf9c1000694f0a79445408c12db58b5f14f4c6c86035d937caad271538d3ad15bbc965df6ba17a544de87da316113d3"
+  }
+}

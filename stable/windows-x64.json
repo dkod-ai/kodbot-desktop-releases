@@ -1,8 +1,8 @@
 {
-  "version": "0.722.2",
-  "commit": "f16228085ccde0ea18e184bda95e8e69ab757352",
+  "version": "0.727.0",
+  "commit": "c7b38ffbb20651d0abf2068171df33c1ded16b56",
   "exe": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.722.2/KodBot-0.722.2-x64-setup.exe",
-    "sha512": "588209d33ec151b7861f8e88ec41c52150b7b7176ad890e3ff07f88d1334dea25156376f751820bc4f90c4f738a814caf87e9745f822c7188dbf9d4fe6d80d80"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.727.0/KodBot-0.727.0-x64-setup.exe",
+    "sha512": "ea7b63813653feb88d4cb78b28abb2aff61eb8353f7f758e2b4984ea13bc07b34542448db5488e620bc5cf12e648062b4a341194a005abd45bcf6bd70aaaea19"
   }
 }

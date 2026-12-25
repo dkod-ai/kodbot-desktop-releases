@@ -1,8 +1,8 @@
 {
-  "version": "0.729.3-nightly.202612240935",
-  "commit": "70e4602ce48a0750c8a3ea1c624747e9804281fd",
+  "version": "0.738.1-nightly.202612250942",
+  "commit": "30d3ffaf688d5b4fc788fc091dacd500e0bf7b19",
   "exe": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.729.3-nightly.202612240935/KodBot-0.729.3-nightly.202612240935-x64-setup.exe",
-    "sha512": "ab589e84920f1ca5fdc4b8a6a5df6be3bcbf32513cd42cff2d789d307c1d384e4da97ed9800cfb0c71dca582784e95e3bdf0452e06a6a12f149c713dc5fb350b"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.738.1-nightly.202612250942/KodBot-0.738.1-nightly.202612250942-x64-setup.exe",
+    "sha512": "b1d7080da144e5cf9fd3dcf9d0128d5ce74b0d10b0387ec97c329faf241fb561cb3d3b1dc9fd5f95a70a21f1ec64729a49b09b1bb6c3e367c3d28cf9a2bd023d"
   }
 }

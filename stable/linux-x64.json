@@ -1,12 +1,12 @@
 {
-  "version": "0.796.1",
-  "commit": "5467d6e090334d9771182904e764bd9a4ce6e9af",
+  "version": "0.797.0",
+  "commit": "cc410c657ac1695f6d9f2b03e9f7aa3e65f3aea5",
   "appimage": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.796.1/KodBot-0.796.1-x64.AppImage",
-    "sha512": "1fc1e669d6395b76c5a6953047fb8671e2a330ef696f9c77a5f594b09a78e10522795eb3e5c4184603234b1dce6d6c6f10a03c39cd314b7092d4868ead9cb453"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.797.0/KodBot-0.797.0-x64.AppImage",
+    "sha512": "1f5944a46aefa48b395f52b23749e4632bd49ccc512d13f70dbeda886171bc518d90964fcd54a4d95ec29ec59168b8e6f95637a62e7a663b7cc83bd981480a87"
   },
   "deb": {
-    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.796.1/KodBot-0.796.1-x64.deb",
-    "sha512": "fda63e74ed89749d23764b3d94fb283f27767c186a238275388670b1f87ec506db52ec1ca335519a411392af3f08c107b477ca6bfe28ab96a7e1f48b2e31f1b9"
+    "url": "https://github.com/dkod-ai/kodbot-desktop-releases/releases/download/v0.797.0/KodBot-0.797.0-x64.deb",
+    "sha512": "0768b4c002a9facb010a3a931ed78757b980047563332900ee1d2c242d63a47717292392d22afcead693a3648c0cde83ed89d6b8eba86de3583ec67beac0691d"
   }
 }
